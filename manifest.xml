@@ -79,12 +79,6 @@
         <transport>hwbinder</transport>
         <fqname>@1.0::IAnt/default</fqname>
     </hal>
-    <hal format="hidl" override="true">
-        <name>com.motorola.hardware.biometric.fingerprint</name>
-        <transport>hwbinder</transport>
-        <fqname>@1.0::IMotoFingerPrint/default</fqname>
-        <fqname>@1.0::IMotoFingerPrintSensorTest/default</fqname>
-    </hal>
     <hal format="hidl">
         <name>com.qualcomm.qti.dpm.api</name>
         <transport>hwbinder</transport>
@@ -99,12 +93,6 @@
         <name>com.qualcomm.qti.uceservice</name>
         <transport>hwbinder</transport>
         <fqname>@2.3::IUceService/com.qualcomm.qti.uceservice</fqname>
-    </hal>
-    <hal format="hidl">
-        <name>motorola.hardware.camera.desktop</name>
-        <transport>hwbinder</transport>
-        <fqname>@1.0::ICameraDesktop/default</fqname>
-        <fqname>@2.0::ICameraDesktop/default</fqname>
     </hal>
     <hal format="hidl">
         <name>vendor.qti.data.factory</name>

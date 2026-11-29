@@ -18,8 +18,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/motorola/sm6375-common',
-    'hardware/motorola',
+    'device/kyocera/kc4350',
     'hardware/qcom-caf/sm8350',
     'hardware/qcom-caf/wlan',
     'vendor/qcom/opensource/commonsys/display',
@@ -57,6 +56,13 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libsnapdragoncolor-manager.so',
     ): blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
+    'vendor/bin/hw/vendor.qti.hardware.vibrator.service.kyocera': blob_fixup()
+        .replace_needed('android.hardware.vibrator-V1-ndk_platform.so', 'android.hardware.vibrator-V1-ndk.so')
+        .replace_needed('vendor.qti.hardware.vibrator.impl.so', 'vendor.qti.hardware.vibrator.impl.kyocera.so'),
+    'vendor/etc/init/vendor.qti.hardware.vibrator.service.kyocera.rc': blob_fixup()
+        .regex_replace('vendor.qti.hardware.vibrator.service', 'vendor.qti.hardware.vibrator.service.kyocera'),
+    'vendor/lib64/vendor.qti.hardware.vibrator.impl.kyocera.so': blob_fixup()
+        .replace_needed('android.hardware.vibrator-V1-ndk_platform.so', 'android.hardware.vibrator-V1-ndk.so'),
     'vendor/lib64/libwvhidl.so': blob_fixup()
         .add_needed('libcrypto_shim.so'),
     ('vendor/bin/init.kernel.post_boot-blair.sh', 'vendor/bin/init.kernel.post_boot-holi.sh'): blob_fixup()
@@ -64,8 +70,8 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'sm6375-common',
-    'motorola',
+    'kc4350',
+    'kyocera',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,

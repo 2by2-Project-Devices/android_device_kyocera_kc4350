@@ -1,0 +1,68 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: kailua <kailua@project2by2.jp>
+Date: Thu, 10 Dec 2026 18:30:00 +0900
+Subject: [PATCH] ims: Hardcode Kyocera TelConfigUtils features
+
+The stock ims.apk queries
+jp.kyocera.telconfig.TelConfigUtils.isSupportFeature(), which only
+exists in the stock framework.jar, so the class initializers of
+ImsConferenceController / ImsSenderRxr / ImsServiceClassTracker fail
+with NoClassDefFoundError.
+
+Stock product/etc/tel_feature.xml enables
+FEATURE_KC_TEL_EMERGENCY_CATEGORY but not
+FEATURE_KC_TEL_VOICE_CONFERENCE_CALL for ro.carrier.brand=YMB
+(style AONE), so hardcode them to true and false respectively.
+
+---
+diff --git a/smali/org/codeaurora/ims/ImsConferenceController.smali b/smali/org/codeaurora/ims/ImsConferenceController.smali
+index e710592..82e0b83 100644
+--- a/smali/org/codeaurora/ims/ImsConferenceController.smali
++++ b/smali/org/codeaurora/ims/ImsConferenceController.smali
+@@ -110,11 +110,7 @@
+     nop
+ 
+     .line 70
+-    const-string v0, "FEATURE_KC_TEL_VOICE_CONFERENCE_CALL"
+-
+-    invoke-static {v0}, Ljp/kyocera/telconfig/TelConfigUtils;->isSupportFeature(Ljava/lang/String;)Z
+-
+-    move-result v0
++    const/4 v0, 0x0
+ 
+     sput-boolean v0, Lorg/codeaurora/ims/ImsConferenceController;->FEATURE_KC_TEL_VOICE_CONFERENCE_CALL:Z
+ 
+diff --git a/smali/org/codeaurora/ims/ImsSenderRxr.smali b/smali/org/codeaurora/ims/ImsSenderRxr.smali
+index 1235600..6e4a123 100644
+--- a/smali/org/codeaurora/ims/ImsSenderRxr.smali
++++ b/smali/org/codeaurora/ims/ImsSenderRxr.smali
+@@ -488,11 +488,7 @@
+     nop
+ 
+     .line 303
+-    const-string v0, "FEATURE_KC_TEL_EMERGENCY_CATEGORY"
+-
+-    invoke-static {v0}, Ljp/kyocera/telconfig/TelConfigUtils;->isSupportFeature(Ljava/lang/String;)Z
+-
+-    move-result v0
++    const/4 v0, 0x1
+ 
+     sput-boolean v0, Lorg/codeaurora/ims/ImsSenderRxr;->FEATURE_KC_TEL_EMERGENCY_CATEGORY:Z
+ 
+diff --git a/smali/org/codeaurora/ims/ImsServiceClassTracker.smali b/smali/org/codeaurora/ims/ImsServiceClassTracker.smali
+index a3b3fa7..32389f3 100644
+--- a/smali/org/codeaurora/ims/ImsServiceClassTracker.smali
++++ b/smali/org/codeaurora/ims/ImsServiceClassTracker.smali
+@@ -96,11 +96,7 @@
+     nop
+ 
+     .line 90
+-    const-string v0, "FEATURE_KC_TEL_VOICE_CONFERENCE_CALL"
+-
+-    invoke-static {v0}, Ljp/kyocera/telconfig/TelConfigUtils;->isSupportFeature(Ljava/lang/String;)Z
+-
+-    move-result v0
++    const/4 v0, 0x0
+ 
+     sput-boolean v0, Lorg/codeaurora/ims/ImsServiceClassTracker;->FEATURE_KC_TEL_VOICE_CONFERENCE_CALL:Z
+ 

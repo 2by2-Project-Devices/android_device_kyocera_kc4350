@@ -1,0 +1,2 @@
+type libpredtm_so_exec, exec_type, vendor_file_type, file_type;
+type pstore, file_type;

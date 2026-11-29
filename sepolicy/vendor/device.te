@@ -1,0 +1,2 @@
+type esfp_dev, dev_type;
+type dnand_device, dev_type;

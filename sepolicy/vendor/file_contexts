@@ -1,3 +1,15 @@
 # Fingerprint
-/(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.3-service\.bangkk          u:object_r:hal_fingerprint_default_exec:s0
-/(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.3-service\.miami           u:object_r:hal_fingerprint_default_exec:s0
+/dev/esfp0                                                                       u:object_r:esfp_dev:s0
+/(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.1-service-rbs u:object_r:hal_fingerprint_default_exec:s0
+
+# Kyocera
+/dev/block/by-name/dnand                                                         u:object_r:dnand_device:s0
+/(vendor|system/vendor)/lib64/libpredtm\.so                                      u:object_r:libpredtm_so_exec:s0
+
+# lkspad
+/(vendor|system/vendor)/bin/lkspad                                               u:object_r:lkspad_exec:s0
+/dev/socket/lkspad                                                               u:object_r:lkspad_socket:s0
+/mnt/vendor/pstore(/.*)?                                                         u:object_r:pstore:s0
+
+# Vibrator
+/(vendor|system/vendor)/bin/hw/vendor\.qti\.hardware\.vibrator\.service\.kyocera u:object_r:hal_vibrator_default_exec:s0
