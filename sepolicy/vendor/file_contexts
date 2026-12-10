@@ -11,5 +11,10 @@
 /dev/socket/lkspad                                                               u:object_r:lkspad_socket:s0
 /mnt/vendor/pstore(/.*)?                                                         u:object_r:pstore:s0
 
+# NFC
+/(vendor|system/vendor)/bin/hw/android\.hardware\.secure_element-service\.nxp    u:object_r:hal_secure_element_default_exec:s0
+/dev/p73                                                                         u:object_r:secure_element_device:s0
+/dev/pn553                                                                       u:object_r:nfc_device:s0
+
 # Vibrator
 /(vendor|system/vendor)/bin/hw/vendor\.qti\.hardware\.vibrator\.service\.kyocera u:object_r:hal_vibrator_default_exec:s0

@@ -722,6 +722,16 @@ vendor/etc/media_holi/video_system_specs.json
 vendor/bin/mlid
 vendor/lib64/libminksocket.so
 
+# NFC
+system/etc/libnfc-nci.conf:product/etc/libnfc-nci.conf
+vendor/etc/init/init.kc.nfc.rc
+vendor/etc/init/init.holi.nfc.rc
+vendor/etc/init/init.holi.se.rc
+vendor/etc/libese-nxp.conf
+vendor/etc/libnfc-nxp.conf
+vendor/libnfc-nxp_RF.conf
+vendor/lib64/libsn100u_fw.so
+
 # PASR manager
 vendor/lib/vendor.qti.memory.pasrmanager@1.0.so
 vendor/lib/vendor.qti.memory.pasrmanager@1.1.so
