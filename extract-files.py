@@ -67,6 +67,12 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libcrypto_shim.so'),
     ('vendor/bin/init.kernel.post_boot-blair.sh', 'vendor/bin/init.kernel.post_boot-holi.sh'): blob_fixup()
         .regex_replace('ro.boot.using_zram_from_fstab', 'ro.vendor.zram.swapon'),
+    'vendor/etc/libnfc-nxp.conf': blob_fixup()
+        .regex_replace(r'(DEFAULT_ISODEP_ROUTE\s*=\s*)0x01\b', r'\g<1>0xC0')
+        .regex_replace(r'(DEFAULT_SYS_CODE_ROUTE\s*=\s*)0x01\b', r'\g<1>0xC0')
+        .regex_replace(r'(DEFAULT_OFFHOST_ROUTE\s*=\s*)0x01\b', r'\g<1>0xC0')
+        .regex_replace(r'(OFFHOST_ROUTE_ESE\s*=\s*\{\s*)01\b', r'\g<1>C0')
+        .add_line_if_missing('DEFAULT_NFCF_ROUTE=0xC0'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
