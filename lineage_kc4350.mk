@@ -14,6 +14,10 @@ $(call inherit-product, device/kyocera/kc4350/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+# WitAqua stuff
+PROCESSOR_INFO := Qualcomm Snapdragon 480
+WITAQUA_MAINTAINER := kailua
+
 PRODUCT_NAME := lineage_kc4350
 PRODUCT_DEVICE := kc4350
 PRODUCT_MANUFACTURER := kyocera
