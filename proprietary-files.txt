@@ -625,6 +625,12 @@ vendor/lib64/libkernelmanager.so
 vendor/lib64/libllvm-glnext.so
 vendor/lib64/libllvm-qcom.so
 
+# Felica
+product/app/MobileFeliCaClient_JPKI/MobileFeliCaClient_JPKI.apk;PRESIGNED
+product/etc/felica/common.cfg
+product/etc/felica/mfm.cfg
+product/etc/felica/mfs.cfg
+
 # Fingerprint
 vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-rbs
 vendor/etc/init/init.fingerprint.egis.rc
