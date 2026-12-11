@@ -1,6 +1,9 @@
 # eBPF
 ro.bpf.kver_override=5.10.239
 
+# eSIM
+masterclear.allow_retain_esim_profiles_after_fdr=true
+
 # IMS
 ro.qcom.ims.use_moto_vt_ext=true
 

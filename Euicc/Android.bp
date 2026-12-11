@@ -1,0 +1,18 @@
+
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+phony {
+    name: "KcEuicc",
+    required: [
+        "EuiccPolicy",
+        "EuiccPolicyKc4350",
+    ],
+}
+
+runtime_resource_overlay {
+    name: "EuiccPolicyKc4350",
+    product_specific: true,
+}
