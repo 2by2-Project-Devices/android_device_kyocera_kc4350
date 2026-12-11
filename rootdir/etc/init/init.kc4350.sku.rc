@@ -1,0 +1,20 @@
+# kc4350 project sku
+
+# Android One S9 (S9-KC)
+on init && property:ro.boot.hardware.sku="OHAGI04"
+    enable vendor.nfc_hal_service
+    enable vendor.secure_element_hal_service
+
+service vendor.nfc_hal_service /vendor/bin/hw/android.hardware.nfc-service.nxp
+    override
+    class early_hal
+    user nfc
+    group nfc drmrpc system
+    disabled
+
+service vendor.secure_element_hal_service /vendor/bin/hw/android.hardware.secure_element-service.nxp
+    override
+    class early_hal
+    user secure_element
+    group secure_element
+    disabled

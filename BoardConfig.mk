@@ -106,6 +106,9 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
 DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix.xml
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 
+ODM_MANIFEST_SKUS += OHAGI05
+ODM_MANIFEST_OHAGI05_FILES := $(DEVICE_PATH)/manifest_no_nfc.xml
+
 # Metadata
 BOARD_USES_METADATA_PARTITION := true
 
