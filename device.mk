@@ -307,6 +307,11 @@ PRODUCT_PACKAGES += \
 PRODUCT_VENDOR_PROPERTY_BLACKLIST := \
     ro.carrier
 
+# Regulatory
+PRODUCT_PACKAGES += \
+    RegulatoryInfoOverlayOHAGI04 \
+    RegulatoryInfoOverlayOHAGI05
+
 # Sensors
 PRODUCT_PACKAGES += \
     android.hardware.sensors-service.multihal
