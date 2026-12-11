@@ -1,0 +1,12 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_static {
+    name: "libinit_kc4350",
+    srcs: ["init_kc4350.cpp"],
+    recovery_available: true,
+    include_dirs: ["system/core/init"],
+    shared_libs: ["libbase"],
+}

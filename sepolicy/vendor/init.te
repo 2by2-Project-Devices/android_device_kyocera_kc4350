@@ -1,1 +1,4 @@
 allow init pstore:dir mounton;
+
+# libinit reads the board name (platform_subtype)
+allow init vendor_sysfs_soc:file r_file_perms;
