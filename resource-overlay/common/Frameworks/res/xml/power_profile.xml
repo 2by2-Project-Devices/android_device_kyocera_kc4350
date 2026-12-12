@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device name="Android">
+    <item name="ambient.on.display0">76.7</item>
+    <item name="screen.on.display0">89</item>
+    <item name="screen.full.display0">279</item>
+    <item name="bluetooth.controller.idle">1.9</item>
+    <item name="bluetooth.controller.rx">15</item>
+    <item name="bluetooth.controller.tx">62</item>
+    <item name="bluetooth.controller.voltage">1300</item>
+    <item name="wifi.on">0.8</item>
+    <item name="wifi.active">310</item>
+    <item name="wifi.scan">200</item>
+    <item name="audio">24</item>
+    <item name="video">92.5</item>
+    <item name="camera.flashlight">150</item>
+    <item name="camera.avg">159</item>
+    <item name="gps.on">55</item>
+    <item name="radio.active">150</item>
+    <item name="radio.scanning">70</item>
+    <array name="radio.on">
+        <value>90</value>
+        <value>2</value>
+        <value>2</value>
+        <value>2</value>
+        <value>2</value>
+    </array>
+    <array name="cpu.clusters.cores">
+        <value>6</value>
+        <value>2</value>
+    </array>
+    <array name="cpu.core_speeds.cluster0">
+        <value>300000</value>
+        <value>576000</value>
+        <value>710400</value>
+        <value>940800</value>
+        <value>1190400</value>
+        <value>1324800</value>
+        <value>1478400</value>
+        <value>1574400</value>
+        <value>1708800</value>
+        <value>1804800</value>
+    </array>
+    <array name="cpu.core_speeds.cluster1">
+        <value>768000</value>
+        <value>979200</value>
+        <value>1017600</value>
+        <value>1248000</value>
+        <value>1401600</value>
+        <value>1536000</value>
+        <value>1651200</value>
+        <value>1804800</value>
+        <value>2035200</value>
+    </array>
+    <item name="cpu.idle">5</item>
+    <item name="battery.capacity">4500</item>
+    <item name="wifi.controller.idle">0.8</item>
+    <item name="wifi.controller.rx">150</item>
+    <item name="wifi.controller.tx">470</item>
+    <item name="wifi.controller.voltage">1300</item>
+    <modem>
+        <sleep>6.5</sleep>
+        <idle>3.9</idle>
+        <active rat="DEFAULT">
+            <receive>174</receive>
+            <transmit level="0">174</transmit>
+        </active>
+    </modem>
+    <item name="modem.controller.voltage">1240</item>
+    <array name="gps.signalqualitybased">
+        <value>40</value>
+        <value>40</value>
+    </array>
+</device>
