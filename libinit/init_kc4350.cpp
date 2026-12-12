@@ -114,7 +114,13 @@ constexpr Variant VARIANTS[] = {
         {
             "OHAGI05",
             "A101KC",
-            "KYOCERA/A101KC/KY21L-ST100:13/TKQ1.221220.001/5.300DE.0320.a:user/release-keys"
+            "KYOCERA/A101KC/KY21L-ST100:13/TKQ1.221220.001/5.300DE.0320.a:user/release-keys",
+        },
+        // あんしんスマホ KY-51B
+        {
+            "OHAGI06",
+            "KY-51B",
+            "KYOCERA/KY-51B/KY-51B:13/TKQ1.221220.001/5.160DC.0352.a:user/release-keys",
         },
 };
 

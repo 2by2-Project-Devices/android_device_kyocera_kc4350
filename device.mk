@@ -143,6 +143,12 @@ PRODUCT_COPY_FILES += \
 $(foreach DEVICE_SKU, $(DEVICE_UNAVAIL_FINGERPRINT_SKUS), \
     $(LOCAL_PATH)/configs/permissions/unavail.android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(DEVICE_SKU)/unavail.android.hardware.fingerprint.xml)
 
+# Felica (KY-51B)
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/felica_ky51b/common.cfg:$(TARGET_COPY_OUT_PRODUCT)/etc/felica_ky51b/common.cfg \
+    $(LOCAL_PATH)/configs/felica_ky51b/mfm.cfg:$(TARGET_COPY_OUT_PRODUCT)/etc/felica_ky51b/mfm.cfg \
+    $(LOCAL_PATH)/configs/felica_ky51b/mfs.cfg:$(TARGET_COPY_OUT_PRODUCT)/etc/felica_ky51b/mfs.cfg
+
 # FM
 PRODUCT_PACKAGES += \
     FM2 \
@@ -242,7 +248,7 @@ PRODUCT_PACKAGES += \
     Tag
 
 DEVICE_UNAVAIL_NFC_SKUS := OHAGI05
-DEVICE_NFC_SKUS := OHAGI04
+DEVICE_NFC_SKUS := OHAGI04 OHAGI06
 
 PRODUCT_COPY_FILES += \
 $(foreach DEVICE_SKU, $(DEVICE_UNAVAIL_NFC_SKUS), \
@@ -326,7 +332,8 @@ PRODUCT_VENDOR_PROPERTY_BLACKLIST := \
 # Regulatory
 PRODUCT_PACKAGES += \
     RegulatoryInfoOverlayOHAGI04 \
-    RegulatoryInfoOverlayOHAGI05
+    RegulatoryInfoOverlayOHAGI05 \
+    RegulatoryInfoOverlayOHAGI06
 
 # Sensors
 PRODUCT_PACKAGES += \
