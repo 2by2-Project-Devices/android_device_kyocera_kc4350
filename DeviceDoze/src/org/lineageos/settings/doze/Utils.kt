@@ -107,6 +107,7 @@ object Utils {
     }
 
     fun getSensor(sm: SensorManager, type: String?): Sensor? {
-        return sm.getSensorList(Sensor.TYPE_ALL).find { it.stringType == type }
+        val sensors = sm.getSensorList(Sensor.TYPE_ALL).filter { it.stringType == type }
+        return sensors.find { it.isWakeUpSensor } ?: sensors.firstOrNull()
     }
 }
