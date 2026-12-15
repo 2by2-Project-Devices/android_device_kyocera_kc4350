@@ -10,6 +10,7 @@ on init && property:ro.boot.hardware.sku="OHAGI06"
     enable vendor.nfc_hal_service
     enable vendor.secure_element_hal_service
     mount none /product/etc/felica_ky51b /product/etc/felica bind
+    setprop persist.radio.multisim.config ssss
 
 service vendor.nfc_hal_service /vendor/bin/hw/android.hardware.nfc-service.nxp
     override
