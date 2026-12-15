@@ -1,0 +1,7 @@
+on boot
+    # LED: Kyocera tri-led ignores brightness writes unless this is set
+    write /sys/class/leds/ledinfo/org_if_enable 1
+
+    # LED: key LEDs (KY-51B only)
+    chown system system /sys/class/leds/aled1/brightness
+    chown system system /sys/class/leds/aled3/brightness

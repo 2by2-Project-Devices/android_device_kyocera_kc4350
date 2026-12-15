@@ -3,6 +3,7 @@
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.1-service-rbs u:object_r:hal_fingerprint_default_exec:s0
 
 # Kyocera
+/(vendor|system/vendor)/bin/kcled                                                u:object_r:kcled_exec:s0
 /dev/block/by-name/dnand                                                         u:object_r:dnand_device:s0
 /(vendor|system/vendor)/lib64/libpredtm\.so                                      u:object_r:libpredtm_so_exec:s0
 

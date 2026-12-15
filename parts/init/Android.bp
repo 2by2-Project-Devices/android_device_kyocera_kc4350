@@ -1,0 +1,11 @@
+//
+// SPDX-FileCopyrightText: The 2by2 Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+prebuilt_etc {
+    name: "init.kcparts.rc",
+    src: "init.kcparts.rc",
+    sub_dir: "init",
+    vendor: true,
+}

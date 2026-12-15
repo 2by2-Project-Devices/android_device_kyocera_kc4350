@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The 2by2 Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- LED lamp -->
+    <string name="led_title">LEDランプ</string>
+    <string name="led_summary">着信時や通知受信時にLEDランプを点灯させます</string>
+    <string name="led_enabled_title">着信時・通知時に点灯</string>
+    <string name="led_color_title">色</string>
+
+    <!-- LED lamp: colors -->
+    <string name="led_color_white">白</string>
+    <string name="led_color_red">赤</string>
+    <string name="led_color_green">緑</string>
+    <string name="led_color_blue">青</string>
+    <string name="led_color_cyan">シアン</string>
+    <string name="led_color_magenta">マゼンタ</string>
+    <string name="led_color_yellow">黄</string>
+    <string name="led_color_orange">オレンジ</string>
+    <string name="led_color_rainbow">レインボー</string>
+
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The 2by2 Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/led_title">
+
+    <SwitchPreferenceCompat
+        android:defaultValue="true"
+        android:key="led_enabled"
+        android:title="@string/led_enabled_title" />
+
+    <jp.project2by2.kcparts.led.LedColorPreference
+        android:defaultValue="ffffff"
+        android:dependency="led_enabled"
+        android:entries="@array/led_color_entries"
+        android:entryValues="@array/led_color_values"
+        android:key="led_color"
+        android:negativeButtonText="@android:string/cancel"
+        android:positiveButtonText="@android:string/ok"
+        android:summary="%s"
+        android:title="@string/led_color_title" />
+
+</PreferenceScreen>

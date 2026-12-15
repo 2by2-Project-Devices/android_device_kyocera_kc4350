@@ -1,0 +1,2 @@
+# Written by Kyocera Parts, read by the vendor LED daemon (kcled)
+system_restricted_prop(kcparts_led_prop)

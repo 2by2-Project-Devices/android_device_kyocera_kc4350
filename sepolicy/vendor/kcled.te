@@ -1,0 +1,15 @@
+type kcled, domain;
+type kcled_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(kcled)
+
+get_prop(kcled, kcparts_led_prop)
+
+allow kcled sysfs_leds:dir r_dir_perms;
+allow kcled vendor_sysfs_graphics:dir r_dir_perms;
+allow kcled vendor_sysfs_graphics:file rw_file_perms;
+
+allow kcled sysfs_vibrator:dir r_dir_perms;
+allow kcled sysfs_vibrator:file r_file_perms;
+
+wakelock_use(kcled)

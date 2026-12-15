@@ -1,0 +1,37 @@
+typeattribute kcparts_app mlstrustedsubject;
+typeattribute kcparts_app coredomain;
+
+app_domain(kcparts_app)
+
+allow kcparts_app {
+  activity_service
+  activity_task_service
+  app_function_service
+  audio_service
+  autofill_service
+  batterystats_service
+  content_capture_service
+  game_service
+  gpu_service
+  hint_service
+  media_session_service
+  netstats_service
+  notification_service
+  permission_checker_service
+  radio_service
+  registry_service
+  sensitive_content_protection_service
+  surfaceflinger_service
+  telecom_service
+  thermal_service
+  trust_service
+  uimode_service
+  vibrator_manager_service
+  voiceinteraction_service
+}:service_manager find;
+
+allow kcparts_app system_app_data_file:dir create_dir_perms;
+allow kcparts_app system_app_data_file:{ file lnk_file } create_file_perms;
+allow kcparts_app system_data_file:dir search;
+
+set_prop(kcparts_app, kcparts_led_prop)

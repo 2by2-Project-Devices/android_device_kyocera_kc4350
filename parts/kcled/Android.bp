@@ -1,0 +1,19 @@
+//
+// SPDX-FileCopyrightText: The 2by2 Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "kcled",
+    srcs: ["kcled.cpp"],
+    init_rc: ["kcled.rc"],
+    vendor: true,
+    shared_libs: [
+        "libbase",
+        "liblog",
+    ],
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+}

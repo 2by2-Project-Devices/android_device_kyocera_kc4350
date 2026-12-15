@@ -1,0 +1,5 @@
+service vendor.kcled /vendor/bin/kcled
+    class main
+    user system
+    group system wakelock
+    capabilities BLOCK_SUSPEND

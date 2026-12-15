@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The 2by2 Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- Kyocera Parts -->
+    <string name="kcparts_title">Kyocera Parts</string>
+
+    <!-- LED lamp -->
+    <string name="led_title">LED lamp</string>
+    <string name="led_summary">Light the LED lamp for incoming calls and notifications</string>
+    <string name="led_enabled_title">Light for calls and notifications</string>
+    <string name="led_color_title">Color</string>
+
+    <!-- LED lamp: colors -->
+    <string name="led_color_white">White</string>
+    <string name="led_color_red">Red</string>
+    <string name="led_color_green">Green</string>
+    <string name="led_color_blue">Blue</string>
+    <string name="led_color_cyan">Cyan</string>
+    <string name="led_color_magenta">Magenta</string>
+    <string name="led_color_yellow">Yellow</string>
+    <string name="led_color_orange">Orange</string>
+    <string name="led_color_rainbow">Rainbow</string>
+
+</resources>
