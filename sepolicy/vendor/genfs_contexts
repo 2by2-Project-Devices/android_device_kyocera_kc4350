@@ -1,0 +1,2 @@
+# Touch
+genfscon sysfs /devices/virtual/ktp/kc_touch/ktp_drv_glove_mode u:object_r:sysfs_touch:s0

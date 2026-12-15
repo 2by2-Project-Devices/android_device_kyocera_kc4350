@@ -16,5 +16,8 @@
 /dev/p73                                                                         u:object_r:secure_element_device:s0
 /dev/pn553                                                                       u:object_r:nfc_device:s0
 
+# Touch HAL
+/(vendor|system/vendor)/bin/hw/vendor\.lineage\.touch-service\.kc4350            u:object_r:hal_lineage_touch_default_exec:s0
+
 # Vibrator
 /(vendor|system/vendor)/bin/hw/vendor\.qti\.hardware\.vibrator\.service\.kyocera u:object_r:hal_vibrator_default_exec:s0

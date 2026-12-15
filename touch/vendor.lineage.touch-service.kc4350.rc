@@ -1,0 +1,9 @@
+on init
+    # Glove Mode
+    chown system system /sys/devices/virtual/ktp/kc_touch/ktp_drv_glove_mode
+    chmod 0660 /sys/devices/virtual/ktp/kc_touch/ktp_drv_glove_mode
+
+service vendor.touch-hal /vendor/bin/hw/vendor.lineage.touch-service.kc4350
+    class hal
+    user system
+    group system
